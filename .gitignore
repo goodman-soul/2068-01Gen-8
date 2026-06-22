@@ -1,0 +1,20 @@
+# Build outputs
+*.o
+*.out
+*.a
+*.so
+*.dylib
+example
+
+# Debug / sanitizer artifacts
+*.dSYM/
+*.gcda
+*.gcno
+*.gcov
+
+# Logs
+*.log
+
+# OS / editor noise
+.DS_Store
+.vscode/
